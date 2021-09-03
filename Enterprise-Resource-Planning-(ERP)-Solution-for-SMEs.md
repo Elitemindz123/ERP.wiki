@@ -1,0 +1,5 @@
+![ERP solution for SMEs](https://miro.medium.com/max/1400/1*oqSH8eWvV-PHYOdqRXSY8g.jpeg)
+
+Elite ERP Solution is an ideally suited to needs for small to medium-sized businesses that can be easily integrated on-premise with the existing application. Some functionalities include financial management, CRM, supply chain management, purchasing and procurement, and reporting and analytics. Small and medium sized businesses require ERP to streamline all departments in order to reduce cost and improve overall Business efficiency which is vital for growth. Elite Mindz [ERP software for small business](https://www.elitemindz.co/blog/procurement-management-software/) can be customized to manage procurement, HR management and other aspects of Business operation.
+
+If you want to know more about the ERP software and then our expert team is always ready. We will be happy talk to you so book your [free ERP demo](https://www.elitemindz.co/schedule-a-demo/). Make automate your business with ERP software.
